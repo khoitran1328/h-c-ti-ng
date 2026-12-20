@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TMK</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar">
+    <div class="logo">🌐 TMK</div>
+    <nav id="nav">
+      <a href="#/dashboard" class="nav-item">📊 Dashboard</a>
+      <a href="#/plan" class="nav-item">🗓 Study Plan</a>
+      <a href="#/vocab" class="nav-item">📚 Vocabulary</a>
+      <a href="#/grammar" class="nav-item">📝 Grammar</a>
+      <a href="#/listening" class="nav-item">🎧 Listening</a>
+      <a href="#/speaking" class="nav-item">🎤 Speaking</a>
+      <a href="#/reading-writing" class="nav-item">📖 Reading & Writing</a>
+      <a href="#/quiz" class="nav-item">🧠 Quiz</a>
+      <a href="#/progress" class="nav-item">📈 Progress</a>
+      <a href="#/ai" class="nav-item">🤖 AI</a>
+      <a href="#/settings" class="nav-item">⚙ Settings</a>
+    </nav>
+    <button id="resetBtn" class="btn-danger">🗑 Đặt lại dữ liệu</button>
+  </aside>
+  <div id="main">
+    <header id="topbar">
+      <button id="menuBtn" class="icon-btn">☰</button>
+      <h1 id="pageTitle">Dashboard</h1>
+      <div class="topbar-right">
+        <span id="streakBadge" class="badge">🔥 0</span>
+        <span id="todayBadge" class="badge">⏱ 0/90'</span>
+      </div>
+    </header>
+    <main id="view"></main>
+  </div>
+</div>
+<div id="toast" class="toast"></div>
+<div id="modal" class="modal hidden"><div class="modal-box"><div id="modalContent"></div><button id="modalClose" class="btn">Đóng</button></div></div>
+<script src="data/english.js"></script>
+<script src="data/japanese.js"></script>
+<script src="data/study-plan.js"></script>
+<script src="js/app.js?v=5035"></script>
+<script src="js/ai.js?v=5035"></script>
+<script src="js/vocab.js?v=5035"></script>
+<script src="js/lessons.js?v=5035"></script>
+<script src="js/quiz.js?v=5035"></script>
+<script src="js/progress.js?v=5035"></script>
+<script>App.init();</script>
+  <script src="js/eval-status.js?v=5035"></script>
+  <script src="js/ai-cooldown.js?v=5035"></script>
+  <script src="js/vocab-writing.js?v=5035"></script>
+  <script src="js/hide-vi-toggle.js?v=5035"></script>
+  <script src="js/anti-duplicate-ai.js?v=5035"></script>
+  <script src="js/flashcard-vi-flip.js?v=5035"></script>
+  <script src="js/force-vi-example-on.js?v=5035"></script>
+  <script src="js/show-srs-unflipped.js?v=5035"></script>
+  <script src="js/xp-reward-summary.js?v=5035"></script>
+</body>
+</html>
